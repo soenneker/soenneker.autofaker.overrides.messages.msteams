@@ -45,6 +45,6 @@
 
     <ItemGroup>
         <PackageReference Include="Soenneker.Messages.MsTeams" Version="11.0.513" />
-        <PackageReference Include="Soenneker.Utils.AutoBogus" Version="11.0.1073" />
+        <PackageReference Include="Soenneker.Utils.AutoBogus" Version="11.0.1074" />
     </ItemGroup>
 </Project>
